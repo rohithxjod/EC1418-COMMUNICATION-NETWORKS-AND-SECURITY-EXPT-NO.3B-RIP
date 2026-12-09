@@ -4,14 +4,17 @@
 To connect computers in multiple networks using Distance Vector Routing Protocol and to verify the connectivity between computers.
 # EQUIPMENTS REQUIRED:
 
+<img width="905" height="227" alt="image" src="https://github.com/user-attachments/assets/7308c44d-0a84-4c42-bd6e-54e72196803e" />
 
 
 # IP ASSIGNMENT:
+<img width="921" height="425" alt="image" src="https://github.com/user-attachments/assets/f26c3f09-3bc7-4718-bb78-48cf2e4e324d" />
 
 
 
 # NETWORK DIAGRAM:
 
+<img width="2340" height="1379" alt="2" src="https://github.com/user-attachments/assets/bbb82ecd-5582-464e-8b6b-f47fe0ff1723" />
 
 # PROCEDURE:
 
@@ -81,6 +84,7 @@ You can also check connectivity between the PCs on different networks to ensure 
 •	Similarly, you can ping between other PCs (e.g., from PC2 to PC5) to verify network connective
  
 # OUTPUT
+![Uploading 3.jpeg…]()
 
 
 
